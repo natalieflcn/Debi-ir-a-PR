@@ -789,4 +789,17 @@
       - default_Avatar (300kb) ✅ ✅
       - diapr.gif (300kb) ✅ ✅ ✅
     - [x] Cloudinary images
-- [ ] Prevent users from logging in until server wakes up
+- [x] Prevent users from logging in until server wakes up
+
+## Week: December 1 - December 2
+
+- [ ] Optimize public landing pages
+  - [ ] Home
+  - [ ] How It Works
+  - [x] About
+    - [x] Panel/Sidebar image (< 30kb - 80kb)
+    - [x] diapr GIF -> mp4 (< 100kb)
+    - [x] Tech Stack icons (< 5kb - 15kb)
+    - [x] Me & Pai (< 50kb - 80kb)
+    - [x] Carousel images (< 50kb - 80kb)
+  - [ ] Resources

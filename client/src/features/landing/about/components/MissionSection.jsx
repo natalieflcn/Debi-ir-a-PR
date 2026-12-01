@@ -3,7 +3,7 @@ import Card from "../../../../shared/components/layout/Card";
 import Image from "../../../../shared/components/ui/Image";
 import Heading from "../../../../shared/components/typography/Heading";
 import styled from "styled-components";
-import diapr from "../../../../assets/images/brand/diapr.gif";
+import diapr from "../../../../assets/images/brand/diapr.mp4";
 
 const sectionItems = [
   {
@@ -62,7 +62,18 @@ export default function MissionSection() {
             $align="center"
           >
             <Row>{item.body}</Row>
-            {item.photo && <Image src={item.photo} $width="25%" />}
+            {item.photo && (
+              <video
+                autoPlay
+                loop
+                muted
+                playsInline
+                preload="metadata"
+                width="25%"
+              >
+                <source src={item.photo} />
+              </video>
+            )}
           </StyledMissionCard>
         </Row>
       ))}

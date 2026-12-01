@@ -7,9 +7,9 @@ import ImageCarousel from "../../../../shared/components/carousel/ImageCarousel"
 import img1 from "../../../../assets/images/about/concho_animation.jpeg";
 import img2 from "../../../../assets/images/about/concho_illustration.jpg";
 import img3 from "../../../../assets/images/about/concho_stamp.jpeg";
-import img4 from "../../../../assets/images/about/dtmf_poster_red.jpg";
-import img5 from "../../../../assets/images/about/dtmf_poster.jpeg";
-import img6 from "../../../../assets/images/about/dtmf_tracklist.jpg";
+import img4 from "../../../../assets/images/about/dtmf_poster_red.webp";
+import img5 from "../../../../assets/images/about/dtmf_poster.webp";
+import img6 from "../../../../assets/images/about/dtmf_tracklist.webp";
 import img7 from "../../../../assets/images/about/dtmf_visual.jpeg";
 import img8 from "../../../../assets/images/about/dtmf_website.webp";
 

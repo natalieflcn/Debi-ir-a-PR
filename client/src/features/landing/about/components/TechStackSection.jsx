@@ -4,11 +4,11 @@ import Heading from "../../../../shared/components/typography/Heading";
 import Bold from "../../../../shared/components/typography/Bold";
 import Image from "../../../../shared/components/ui/Image";
 import styled from "styled-components";
-import React from "../../../../assets/images/content/ReactLogo.png";
+import React from "../../../../assets/images/content/ReactLogo.webp";
 import NodeJs from "../../../../assets/images/content/NodeJSLogo.webp";
-import Express from "../../../../assets/images/content/ExpressLogo.png";
+import Express from "../../../../assets/images/content/ExpressLogo.webp";
 import MongoDB from "../../../../assets/images/content/MongoDBLogo.webp";
-import TainoBullet from "../../../../assets/images/ui/PRSun.png";
+import TainoBullet from "../../../../assets/images/ui/PRSun.webp";
 
 const sectionItems = [
   {
