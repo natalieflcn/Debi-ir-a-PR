@@ -14,11 +14,11 @@ import {
 } from "./historySection.styles";
 import Card from "../../../../shared/components/layout/Card";
 import ExternalLink from "../../../../shared/components/routing/ExternalLink";
-import WarAgainstAllPuertoRicans from "../../../../assets/images/content/WarAgainstAllPuertoRicansCover.png";
-import BattleForParadise from "../../../../assets/images/content/TheBattleForParadiseCover.png";
-import AftershocksOfDisaster from "../../../../assets/images/content/AftershocksOfDisasterCover.png";
-import MattersOfChoice from "../../../../assets/images/content/MattersOfChoiceCover.png";
-import LasCarpetas from "../../../../assets/images/content/LasCarpetasCover.png";
+import WarAgainstAllPuertoRicans from "../../../../assets/images/content/WarAgainstAllPuertoRicansCover.webp";
+import BattleForParadise from "../../../../assets/images/content/TheBattleForParadiseCover.webp";
+import AftershocksOfDisaster from "../../../../assets/images/content/AftershocksOfDisasterCover.webp";
+import MattersOfChoice from "../../../../assets/images/content/MattersOfChoiceCover.webp";
+import LasCarpetas from "../../../../assets/images/content/LasCarpetasCover.webp";
 
 const videos = [
   {

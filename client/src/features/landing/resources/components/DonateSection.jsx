@@ -14,11 +14,11 @@ import Card from "../../../../shared/components/layout/Card";
 import { useRef } from "react";
 import ExternalLink from "../../../../shared/components/routing/ExternalLink";
 import styled from "styled-components";
-import FCPRLogo from "../../../../assets/images/content/FundacionComunitaria.png";
-import CSPRLogo from "../../../../assets/images/content/ComedoresSociales.png";
-import PRxPRLogo from "../../../../assets/images/content/PRxPR.png";
-import PRBlackout from "../../../../assets/images/content/PRBlackout.jpg";
-import PRParadise from "../../../../assets/images/content/PuertoRicanParadise.jpg";
+import FCPRLogo from "../../../../assets/images/content/FundacionComunitaria.webp";
+import CSPRLogo from "../../../../assets/images/content/ComedoresSociales.webp";
+import PRxPRLogo from "../../../../assets/images/content/PRxPR.webp";
+import PRBlackout from "../../../../assets/images/content/PRBlackout.webp";
+import PRParadise from "../../../../assets/images/content/PuertoRicanParadise.webp";
 
 const organizations = [
   {

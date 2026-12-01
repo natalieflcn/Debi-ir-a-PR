@@ -10,8 +10,8 @@ import {
   StyledEndActSection,
 } from "./endActSection.styles";
 import ExternalLink from "../../../../shared/components/routing/ExternalLink";
-import PRxDC from "../../../../assets/images/content/PRxDC.jpg";
-import PRProtest from "../../../../assets/images/content/PRProtest.jpg";
+import PRxDC from "../../../../assets/images/content/PRxDC.webp";
+import PRProtest from "../../../../assets/images/content/PRProtest.webp";
 
 const acts = [
   {

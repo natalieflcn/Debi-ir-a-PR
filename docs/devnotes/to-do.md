@@ -802,4 +802,8 @@
     - [x] Tech Stack icons (< 5kb - 15kb)
     - [x] Me & Pai (< 50kb - 80kb)
     - [x] Carousel images (< 50kb - 80kb)
-  - [ ] Resources
+  - [x] Resources
+    - [x] Panel/Sidebar image (< 30kb - 80kb)
+    - [x] Book icons (< 5kb - 15kb)
+    - [x] Content images (< 50kb - 80kb)
+    - [x] Organization logos (< 5kb - 15kb)

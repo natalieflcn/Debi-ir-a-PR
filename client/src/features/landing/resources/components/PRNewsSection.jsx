@@ -6,7 +6,7 @@ import Heading from "../../../../shared/components/typography/Heading";
 import Button from "../../../../shared/components/ui/Button";
 import Card from "../../../../shared/components/layout/Card";
 import ExternalLink from "../../../../shared/components/routing/ExternalLink";
-import SanJuan from "../../../../assets/images/content/SanJuan.jpg";
+import SanJuan from "../../../../assets/images/content/SanJuan.webp";
 
 const StyledPRNewsSection = styled.div`
   display: flex;
