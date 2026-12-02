@@ -815,12 +815,12 @@
     - [x] Login page
     - [x] Explorer signup page
     - [x] Ambassador signup page
-  - [ ] Optimize internal application images
-    - [ ] Badge Collection dashboard item
-    - [ ] Badge Collection on Explorer Profile
-    - [ ] Badge Collection to Explorer Details
-    - [ ] Exploration header images
-  - [ ] Compress Blue and Red Overlays
-- [ ] Make badges larger
+  - [x] Optimize internal application images
+    - [x] Badge Collection dashboard item
+    - [x] Badge Collection on Explorer Profile
+    - [x] Badge Collection to Explorer Details
+    - [x] Exploration header images
+  - [x] Compress Blue and Red Overlays
+- [x] Make badges larger
 - [ ] Implement cache for badges, exploration data?
 - [ ] Add voices to Brush Up Your Spanish
