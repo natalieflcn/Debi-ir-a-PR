@@ -38,3 +38,5 @@ export const ResourcesTheme = {
 
   buttonAudio: leavesRustling,
 };
+
+export const resourcesThemeImages = [TreeBark];

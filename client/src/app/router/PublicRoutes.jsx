@@ -4,21 +4,14 @@ import { preloadImages } from "../../shared/utils/helpers";
 
 // Image Imports
 import workflowCard from "../../assets/images/ui/WorkflowCard.webp";
-import treeBark from "../../assets/images/ui/TreeBark.webp";
-import scrapPaper from "../../assets/images/ui/ScrapPaper.webp";
+import { aboutThemeImages } from "../../styles/themes/aboutTheme";
+import { resourcesThemeImages } from "../../styles/themes/resourcesTheme";
 import explorerSignup from "../../assets/videos/explorerSignup.webp";
 import explorations from "../../assets/videos/explorations.webp";
 import heroStill from "../../assets/images/ui/PRHeroStill.webp";
 
 // Lazy Imported Components
-// const HomePage = lazy(() => import("@/features/landing/home/page/HomePage"));
-// const Workflow = lazy(
-//   () => import("@/features/landing/workflow/page/Workflow"),
-// );
-// const About = lazy(() => import("@/features/landing/about/page/About"));
-// const Resources = lazy(
-//   () => import("@/features/landing/resources/page/Resources"),
-// );
+
 const Login = lazy(() => import("@/features/auth/pages/Login"));
 const ExplorerSignup = lazy(
   () => import("@/features/auth/pages/ExplorerSignup"),
@@ -36,8 +29,8 @@ const Unauthorized = lazy(() => import("@/errors/Unauthorized"));
 
 const homeImages = [heroStill];
 const workflowImages = [workflowCard, explorerSignup, explorations];
-const aboutImages = [treeBark];
-const resourcesImages = [scrapPaper];
+const aboutImages = [...aboutThemeImages];
+const resourcesImages = [...resourcesThemeImages];
 
 // Public Route Definitons
 const PublicRoutes = [

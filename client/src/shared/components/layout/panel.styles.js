@@ -9,7 +9,10 @@ export const StyledPanel = styled.div`
   max-width: 51rem;
   padding: 1.75rem;
   border-radius: var(--border-radius-lg);
-  transition: all 0.3s ease-in;
+  transition:
+    box-shadow 0.3s ease-in,
+    color 0.2s ease-in,
+    text-shadow 0.2s ease-in;
 
   background: ${({ $theme }) => $theme.panelBackground};
   background-size: auto;
@@ -49,7 +52,7 @@ export const StyledHeading = styled(Heading)`
   text-shadow: var(--text-shadow-offset-sm)
     ${({ $isOpen, $theme }) =>
       $isOpen ? $theme.panelHeadingHoverShadow : $theme.panelHeadingShadow};
-  transition: all 0.4s;
+  transition: box-shadow 0.3s ease-in;
   line-height: var(--line-height-lg);
   flex-wrap: wrap;
 

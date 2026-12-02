@@ -31,7 +31,9 @@ const MenuHeading = styled(Heading)`
   text-shadow: var(--text-shadow-offset-md)
     ${({ $theme }) => $theme.sidebarHeadingShadow};
   color: ${({ $theme }) => $theme.sidebarHeadingColor};
-  transition: all 0.2s;
+  transition:
+    text-shadow 0.3s ease-in,
+    color 0.3 ease-in;
   line-height: var(--line-height-lg);
 
   &:not(:first-child) {
@@ -57,7 +59,10 @@ const MenuItem = styled.li`
   font-size: var(--font-size-md);
   font-weight: var(--font-weight-boldest);
   color: ${({ $theme }) => $theme.sidebarMenuItemColor};
-  transition: all 0.2s;
+  transition:
+    border-left 0.2s ease-in,
+    color 0.2s ease-in,
+    text-shadow 0.2s ease-in;
 
   &:hover {
     border-left: 2px solid ${({ $theme }) => $theme.sidebarMenuItemBorderHover};

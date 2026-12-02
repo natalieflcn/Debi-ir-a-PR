@@ -37,3 +37,5 @@ export const AboutTheme = {
 
   buttonAudio: TearPaper,
 };
+
+export const aboutThemeImages = [ScrapPaper];
