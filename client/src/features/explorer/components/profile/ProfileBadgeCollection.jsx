@@ -62,7 +62,7 @@ const ProfileBadgeCollection = function ({ earnedBadges, badges = [] }) {
 
     const { badge } = badges.find((badge) => badge._id === badgeId);
     const { name, description } = badge;
-    const image = optimize(badge?.image[0]?.url) ?? diapr;
+    const image = optimize(badge?.image[0]?.url, "tiny") ?? diapr;
 
     setCurrentBadgeDetails({ name, description, image, isEarned });
   }
@@ -92,7 +92,7 @@ const ProfileBadgeCollection = function ({ earnedBadges, badges = [] }) {
               >
                 {isEarned ? (
                   <Image
-                    src={optimize(badge?.badge?.image[0]?.url)}
+                    src={optimize(badge?.badge?.image[0]?.url, "tiny")}
                     alt={badge.name}
                     $width="5rem"
                   />
@@ -118,7 +118,7 @@ const ProfileBadgeCollection = function ({ earnedBadges, badges = [] }) {
             </Heading>
 
             {currentBadgeDetails.isEarned ? (
-              <Image src={currentBadgeDetails.image} $width="5rem" />
+              <Image src={currentBadgeDetails.image} $width="10rem" />
             ) : (
               <FaLock size={50} fill="var(--color-dark-200)" />
             )}

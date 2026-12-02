@@ -14,7 +14,7 @@ const cookieParser = require("cookie-parser");
 
 const app = express();
 
-const allowedOrigin = process.env.CLIENT_URL || "http://localhost:5173";
+const allowedOrigin = process.env.CLIENT_URL || "http://localhost:4173";
 
 app.use(
   cors({

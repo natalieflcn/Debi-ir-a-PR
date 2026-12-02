@@ -793,11 +793,11 @@
 
 ## Week: December 1 - December 2
 
-- [ ] Optimize public landing pages
-  - [ ] Home
-    - [ ] Replace Hero GIF with video or lazy load everything else
-    - [ ] Meet Puerto Rico photos (< 50kb - 80kb)
-    - [ ] Track Your Journey graphic (< 50kb - 80kb)
+- [x] Optimize public landing pages
+  - [x] Home
+    - [x] Install Hero still while Hero GIF is still being fetched
+    - [x] Meet Puerto Rico photos (< 50kb - 80kb)
+    - [x] Track Your Journey graphic (< 50kb - 80kb)
   - [x] How It Works
     - [x] Videos (< 1.5mb - 2.0mb)
   - [x] About
@@ -811,10 +811,16 @@
     - [x] Book icons (< 5kb - 15kb)
     - [x] Content images (< 50kb - 80kb)
     - [x] Organization logos (< 5kb - 15kb)
-  - [ ] Preload images for auth routes
-    - [ ] Login page
-    - [ ] Explorer signup page
-    - [ ] Ambassador signup page
-
+  - [x] Preload images for auth routes
+    - [x] Login page
+    - [x] Explorer signup page
+    - [x] Ambassador signup page
+  - [ ] Optimize internal application images
+    - [ ] Badge Collection dashboard item
+    - [ ] Badge Collection on Explorer Profile
+    - [ ] Badge Collection to Explorer Details
+    - [ ] Exploration header images
+  - [ ] Compress Blue and Red Overlays
 - [ ] Make badges larger
+- [ ] Implement cache for badges, exploration data?
 - [ ] Add voices to Brush Up Your Spanish

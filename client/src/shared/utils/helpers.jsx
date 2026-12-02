@@ -28,11 +28,21 @@ export const verifyPRZipcode = function (zipcode) {
   return prZipRegex.test(zipcode);
 };
 
-export function optimize(url, width) {
-  if (!url?.includes("/upload/")) return url;
-  const w = width ? `,c_limit,w_${width}` : "";
+const PRESETS = {
+  tiny: { width: 350, quality: "q_auto:low" }, // aim: ~50 KB
+  small: { width: 800, quality: "q_auto:eco" }, // aim: ~100 KB
+  medium: { width: 1200, quality: "q_auto:good" },
+};
 
-  return url.replace("/upload/", `/upload/f_auto,q_auto:eco${w}/`);
+export function optimize(url, preset = "small") {
+  if (!url?.includes("/upload/")) return url;
+
+  const { width, quality } = PRESETS[preset] ?? PRESETS.small;
+
+  return url.replace(
+    "/upload/",
+    `/upload/f_auto,${quality},c_limit,w_${width}/`,
+  );
 }
 
 export function preloadImages(srcs, timeout = 4000) {
