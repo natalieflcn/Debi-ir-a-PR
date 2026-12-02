@@ -11,14 +11,14 @@ import explorations from "../../assets/videos/explorations.webp";
 import heroStill from "../../assets/images/ui/PRHeroStill.webp";
 
 // Lazy Imported Components
-const HomePage = lazy(() => import("@/features/landing/home/page/HomePage"));
-const Workflow = lazy(
-  () => import("@/features/landing/workflow/page/Workflow"),
-);
-const About = lazy(() => import("@/features/landing/about/page/About"));
-const Resources = lazy(
-  () => import("@/features/landing/resources/page/Resources"),
-);
+// const HomePage = lazy(() => import("@/features/landing/home/page/HomePage"));
+// const Workflow = lazy(
+//   () => import("@/features/landing/workflow/page/Workflow"),
+// );
+// const About = lazy(() => import("@/features/landing/about/page/About"));
+// const Resources = lazy(
+//   () => import("@/features/landing/resources/page/Resources"),
+// );
 const Login = lazy(() => import("@/features/auth/pages/Login"));
 const ExplorerSignup = lazy(
   () => import("@/features/auth/pages/ExplorerSignup"),
@@ -46,34 +46,42 @@ const PublicRoutes = [
     children: [
       {
         index: true,
-        element: <HomePage />,
-        loader: async () => {
-          await preloadImages(homeImages);
-          return null;
+        lazy: async () => {
+          const [{ default: Component }] = await Promise.all([
+            import("@/features/landing/home/page/HomePage"),
+            preloadImages(homeImages),
+          ]);
+          return { Component };
         },
       },
       {
         path: "how-it-works",
-        element: <Workflow />,
-        loader: async () => {
-          await preloadImages(workflowImages);
-          return null;
+        lazy: async () => {
+          const [{ default: Component }] = await Promise.all([
+            import("@/features/landing/workflow/page/Workflow"),
+            preloadImages(workflowImages),
+          ]);
+          return { Component };
         },
       },
       {
         path: "about",
-        element: <About />,
-        loader: async () => {
-          await preloadImages(aboutImages);
-          return null;
+        lazy: async () => {
+          const [{ default: Component }] = await Promise.all([
+            import("@/features/landing/about/page/About"),
+            preloadImages(aboutImages),
+          ]);
+          return { Component };
         },
       },
       {
         path: "resources",
-        element: <Resources />,
-        loader: async () => {
-          await preloadImages(resourcesImages);
-          return null;
+        lazy: async () => {
+          const [{ default: Component }] = await Promise.all([
+            import("@/features/landing/resources/page/Resources"),
+            preloadImages(resourcesImages),
+          ]);
+          return { Component };
         },
       },
       { path: "login", element: <Login /> },
