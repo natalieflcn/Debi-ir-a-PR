@@ -5,8 +5,6 @@ import Heading from "../../../../shared/components/typography/Heading";
 import Button from "../../../../shared/components/ui/Button";
 import WorkflowStep from "./WorkflowStep";
 import RouterLink from "../../../../shared/components/routing/RouterLink";
-import BlueCard from "../../../../assets/images/ui/blue-water.gif";
-import RedCard from "../../../../assets/images/ui/red-sand.gif";
 import Sand from "../../../../assets/images/ui/Sand.webp";
 
 const StyledWorkFlowCard = styled(Card)`

@@ -34,3 +34,29 @@ export function optimize(url, width) {
 
   return url.replace("/upload/", `/upload/f_auto,q_auto:eco${w}/`);
 }
+
+export function preloadImages(srcs, timeout = 4000) {
+  const loads = srcs.map(
+    (src) =>
+      new Promise((resolve) => {
+        const img = new Image();
+        img.src = src;
+        // decode() waits until the image is ready to paint, not just downloaded
+        if (img.decode) img.decode().then(resolve, resolve);
+        else {
+          img.onload = resolve;
+          img.onerror = resolve;
+        }
+      }),
+  );
+
+  // Don't wait forever on a bad connection
+  let timer;
+  const timeoutPromise = new Promise((resolve) => {
+    timer = setTimeout(resolve, timeout);
+  });
+
+  return Promise.race([Promise.all(loads), timeoutPromise]).finally(() =>
+    clearTimeout(timer),
+  );
+}
