@@ -3,7 +3,7 @@ import Heading from "../../../../shared/components/typography/Heading";
 import Row from "../../../../shared/components/layout/Row";
 import Card from "../../../../shared/components/layout/Card";
 import Image from "../../../../shared/components/ui/Image";
-import { forwardRef, useState } from "react";
+import { useState } from "react";
 
 import { FaLock } from "react-icons/fa6";
 import Modal from "../../../../shared/components/modal/Modal";

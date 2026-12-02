@@ -22,7 +22,6 @@ import { formatDate } from "../../../../shared/utils/helpers";
 import { useAuth } from "../../../auth/contexts/AuthContext";
 import AdminShowCreatedExplorations from "../../../../shared/components/management/AdminShowCreatedExplorations";
 import Spinner from "../../../../shared/components/ui/Spinner";
-import { useAdminUI } from "../../../admin/contexts/AdminUIContext";
 
 const AmbassadorExplorationsTableColumns = function (users) {
   return [
@@ -187,7 +186,7 @@ const ITEMS_PER_PAGE = 12;
 
 function ManageExplorations() {
   const { viewMode, setViewMode } = useAmbassadorUI();
-  const { explorations, total, results, users } = useLoaderData();
+  const { explorations, total, users } = useLoaderData();
   const { user } = useAuth();
   const navigation = useNavigation();
 

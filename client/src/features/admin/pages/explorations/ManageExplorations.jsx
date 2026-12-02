@@ -188,7 +188,7 @@ const ITEMS_PER_PAGE = 12;
 
 function ManageExplorations() {
   const { viewMode, setViewMode } = useAdminUI();
-  const { explorations, total, results, users } = useLoaderData();
+  const { explorations, total, users } = useLoaderData();
   const { user } = useAuth();
   const navigation = useNavigation();
 

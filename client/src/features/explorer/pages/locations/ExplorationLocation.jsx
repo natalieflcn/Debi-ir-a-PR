@@ -6,8 +6,7 @@ import Row from "../../../../shared/components/layout/Row";
 import Heading from "../../../../shared/components/typography/Heading";
 import ExplorationLocationCard from "../../../locations/components/ExplorationLocationCard";
 import { ExplorationLocationHeading } from "../../../locations/components/explorationLocationCard.styles";
-import { useState } from "react";
-import { useParams } from "react-router-dom";
+
 import { useLoaderData } from "react-router-dom";
 import styled from "styled-components";
 import { formatDate } from "../../../../shared/utils/helpers";
@@ -45,12 +44,7 @@ const CompletedRow = styled(Row)`
   }
 `;
 
-function ExplorerHeaderDetails({
-  userCompleted,
-  visitedAt,
-  locationName,
-  mutateIsPending,
-}) {
+function ExplorerHeaderDetails({ userCompleted, visitedAt, mutateIsPending }) {
   return (
     <>
       {mutateIsPending && (
@@ -132,7 +126,7 @@ function ExplorationLocation() {
   const { exploration, location } = useLoaderData();
   const QueryClient = useQueryClient();
   const { user } = useAuth();
-  const { isPending, isError, data, error, isSuccess } = useQuery({
+  const { isPending, data, isSuccess } = useQuery({
     queryKey: ["explorationProgress", exploration._id, user._id],
     queryFn: () => getExplorationProgress(exploration._id),
   });

@@ -1,13 +1,12 @@
-import Card from "../../../shared/components/layout/Card";
 import Heading from "../../../shared/components/typography/Heading";
 import Bold from "../../../shared/components/typography/Bold";
 import { IoFlag } from "react-icons/io5";
 import { IoLocationSharp } from "react-icons/io5";
-import Image from "../../../shared/components/ui/Image";
+
 import Row from "../../../shared/components/layout/Row";
 import Button from "../../../shared/components/ui/Button";
-import { IoCheckmarkCircleSharp } from "react-icons/io5";
-import { FaArrowLeft, FaRegCircle } from "react-icons/fa";
+
+import { FaArrowLeft } from "react-icons/fa";
 import { ExplorationTag } from "../../../shared/components/form/ExplorationTagBuilder";
 import {
   ExplorationCardAbout,
@@ -18,19 +17,14 @@ import {
   ExplorationCardLocations,
   ExplorationDescription,
   ExplorationDetailsRow,
-  ExplorationImagesRow,
   StyledExplorationCard,
   StyledHeaderDetailsRow,
 } from "../../explorations/components/explorationCard.styles";
 
-import {
-  ExplorationLocationTag,
-  TagCollection,
-} from "../../locations/components/explorationLocationCard.styles";
+import { TagCollection } from "../../locations/components/explorationLocationCard.styles";
 import RouterLink from "../../../shared/components/routing/RouterLink";
 import { capitalize, optimize } from "../../../shared/utils/helpers";
-import { startExploration } from "../../../services/explorationProgress";
-import Spinner from "../../../shared/components/ui/Spinner";
+
 import ExplorationMap from "../../../shared/components/map/ExplorationMap";
 import ImageCarousel from "../../../shared/components/carousel/ImageCarousel";
 

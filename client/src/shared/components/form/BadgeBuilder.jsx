@@ -1,12 +1,10 @@
 import { useState } from "react";
 import Row from "../layout/Row";
 import Button from "../ui/Button";
-import Heading from "../typography/Heading";
 import Modal from "../modal/Modal";
 import styled from "styled-components";
 import BadgeForm from "./BadgeForm";
-import Image from "../ui/Image";
-import { useMemo } from "react";
+
 import { useEffect } from "react";
 import { optimize } from "../../utils/helpers";
 
@@ -44,12 +42,6 @@ function BadgeBuilder({ value, onSelect }) {
     setBlobUrl(url);
     return () => URL.revokeObjectURL(url);
   }, [img, isFile]);
-
-  const previewUrl = isFile
-    ? blobUrl
-    : typeof img === "string"
-      ? img
-      : (optimize(img?.url) ?? null);
 
   return (
     <StyledBadgeBuilder>

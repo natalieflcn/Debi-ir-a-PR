@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Button from "../ui/Button";
 
 import styled from "styled-components";
@@ -7,11 +7,8 @@ import Row from "../layout/Row";
 import { IoIosCheckbox } from "react-icons/io";
 import { MdCheckBoxOutlineBlank } from "react-icons/md";
 import Heading from "../typography/Heading";
-import {
-  TagCollection,
-  ExplorationLocationTag,
-} from "../../../features/locations/components/explorationLocationCard.styles";
-import { capitalize } from "../../utils/helpers";
+import { TagCollection } from "../../../features/locations/components/explorationLocationCard.styles";
+
 import Bold from "../typography/Bold";
 
 const TagCategories = [
@@ -58,7 +55,7 @@ export const ExplorationTag = styled.span`
   font-size: var(--font-size-xs);
 `;
 
-function ExplorationTagBuilder({ exploration, tags, onChange }) {
+function ExplorationTagBuilder({ tags, onChange }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   function toggleTag(tagId) {

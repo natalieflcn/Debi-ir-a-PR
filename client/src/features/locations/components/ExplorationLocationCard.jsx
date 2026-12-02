@@ -1,11 +1,11 @@
-import { IoCheckmarkCircleSharp, IoLocationSharp } from "react-icons/io5";
+import { IoLocationSharp } from "react-icons/io5";
 import Row from "../../../shared/components/layout/Row";
 
 import Bold from "../../../shared/components/typography/Bold";
 import Heading from "../../../shared/components/typography/Heading";
 import Button from "../../../shared/components/ui/Button";
-import Image from "../../../shared/components/ui/Image";
-import { FaArrowLeft, FaRegCircle } from "react-icons/fa";
+
+import { FaArrowLeft } from "react-icons/fa";
 import {
   ExplorationLocationAbout,
   ExplorationLocationBody,
@@ -57,7 +57,6 @@ const LocationDescription = styled.p`
 function ExplorationLocationCard({
   exploration,
   location,
-  userCompleted,
   headerDetails,
   footerCTA,
   type = "",

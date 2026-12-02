@@ -1,7 +1,6 @@
 import Row from "../../../../shared/components/layout/Row";
 import Card from "../../../../shared/components/layout/Card";
-import Heading from "../../../../shared/components/typography/Heading";
-import styled from "styled-components";
+
 import Bold from "../../../../shared/components/typography/Bold";
 import SmallText from "../../../../shared/components/typography/SmallText";
 

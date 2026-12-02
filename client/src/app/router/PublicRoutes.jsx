@@ -1,8 +1,5 @@
 import { lazy } from "react";
-import { Route } from "react-router-dom";
-import RouteError from "../../errors/RouteError";
 
-import { rootLoader } from "./loaders/utils/rootLoader";
 import PublicOnlyRoute from "./loaders/utils/PublicOnlyRoute";
 
 const HomePage = lazy(() => import("@/features/landing/home/page/HomePage"));

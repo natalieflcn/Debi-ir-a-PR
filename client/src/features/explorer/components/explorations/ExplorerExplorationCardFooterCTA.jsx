@@ -9,7 +9,7 @@ import SpinnerMini from "../../../../shared/components/ui/SpinnerMini";
 import { useState } from "react";
 import Modal from "../../../../shared/components/modal/Modal";
 import DeleteConfirmationModal from "../../../../shared/components/modal/DeleteConfirmationModal";
-import { useNavigate, useNavigation } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import diapr from "../../../../assets/images/brand/diapr.svg";
 import { optimize } from "../../../../shared/utils/helpers";
 

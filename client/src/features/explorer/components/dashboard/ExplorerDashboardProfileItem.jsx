@@ -1,5 +1,3 @@
-import styled from "styled-components";
-import ExplorerDashboardItem from "../../../../shared/components/layout/DashboardItem";
 import Heading from "../../../../shared/components/typography/Heading";
 import Image from "../../../../shared/components/ui/Image";
 import Button from "../../../../shared/components/ui/Button";

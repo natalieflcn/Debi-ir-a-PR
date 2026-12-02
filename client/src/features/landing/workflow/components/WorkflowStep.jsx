@@ -4,7 +4,7 @@ import Row from "../../../../shared/components/layout/Row";
 import Heading from "../../../../shared/components/typography/Heading";
 import Image from "../../../../shared/components/ui/Image";
 import Card from "../../../../shared/components/layout/Card";
-import WorkflowCard from "../../../../assets/images/ui/WorkflowCard.png";
+import WorkflowCard from "../../../../assets/images/ui/WorkflowCard.webp";
 import LazyVideo from "./LazyVideo";
 
 const StyledStep = styled.div`

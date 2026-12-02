@@ -9,7 +9,7 @@ import Card from "../layout/Card";
 import Heading from "../typography/Heading";
 import Bold from "../typography/Bold";
 import ProgressBar from "../ui/ProgressBar";
-import { useRef } from "react";
+
 import { useEffect } from "react";
 import RouterLink from "../routing/RouterLink";
 import diapr from "../../../assets/images/brand/diapr.svg";

@@ -7,8 +7,6 @@ import { IoLocationSharp } from "react-icons/io5";
 import Row from "../../../shared/components/layout/Row";
 import Button from "../../../shared/components/ui/Button";
 import RouterLink from "../../../shared/components/routing/RouterLink";
-import { useQuery } from "@tanstack/react-query";
-import { getExplorationProgress } from "../../../services/explorationProgress";
 import { optimize } from "../../../shared/utils/helpers";
 
 const StyledExplorationCard = styled(Card)`

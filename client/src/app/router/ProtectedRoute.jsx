@@ -1,16 +1,8 @@
-import { Navigate, Outlet, useLoaderData } from "react-router-dom";
+import { Navigate, Outlet } from "react-router-dom";
 import { useAuth } from "../../features/auth/contexts/AuthContext";
 
-function rolePrefix(user) {
-  return user?.role === "admin"
-    ? "/admin"
-    : user?.role === "ambassador"
-      ? "/ambassador"
-      : "";
-}
-
 function ProtectedRoute({ allowedRoles }) {
-  const { user, logoutUser } = useAuth();
+  const { user } = useAuth();
 
   if (!user) {
     return <Navigate to="/login" replace />;

@@ -1,5 +1,5 @@
 import { getExploration } from "../../../../services/explorations";
-import { getAllUsers, getUsers } from "../../../../services/users";
+import { getAllUsers } from "../../../../services/users";
 
 export async function adminExplorationLoader({ params }) {
   const { explorationId } = params;

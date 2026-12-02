@@ -1,9 +1,8 @@
-import { useState } from "react";
 import Modal from "./Modal";
 import Row from "../layout/Row";
 import Bold from "../typography/Bold";
 import SmallText from "../typography/SmallText";
-import Button from "../ui/Button";
+
 import SpinnerMini from "../ui/SpinnerMini";
 
 function UploadingModal({ isUploading, isSubmitting, errors, onClose }) {

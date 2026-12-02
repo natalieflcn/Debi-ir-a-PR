@@ -7,7 +7,6 @@ import Input from "../../../shared/components/form/Input";
 import Bold from "../../../shared/components/typography/Bold";
 import Button from "../../../shared/components/ui/Button";
 import RouterLink from "../../../shared/components/routing/RouterLink";
-import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { signupAmbassador, signupExplorer } from "../../../services/auth";
 import { useAuth } from "../contexts/AuthContext";

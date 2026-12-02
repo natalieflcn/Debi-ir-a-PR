@@ -5,15 +5,14 @@ import Input from "../../../../shared/components/form/Input";
 import CondensedTable from "../../../../shared/components/ui/CondensedTable";
 import Button from "../../../../shared/components/ui/Button";
 import Bold from "../../../../shared/components/typography/Bold";
-import ExplorationsFilters from "../../../explorations/components/ExplorationsFilters";
+
 import FilterDropdown from "../../../../shared/components/dropdown/FilterDropdown";
 import RouterLink from "../../../../shared/components/routing/RouterLink";
 import { useEffect, useState } from "react";
 import Pagination from "../../../../shared/components/ui/Pagination";
 import { useLoaderData, useSearchParams } from "react-router-dom";
 import { capitalize, formatDate } from "../../../../shared/utils/helpers";
-import { getUsers } from "../../../../services/users";
-import SpinnerMini from "../../../../shared/components/ui/SpinnerMini";
+
 import { useAuth } from "../../../auth/contexts/AuthContext";
 
 export const UsersTableColumns = function (role) {

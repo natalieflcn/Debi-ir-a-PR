@@ -3,7 +3,6 @@ import ProfileInformation from "../../../../shared/components/profile/ProfileInf
 import ProfileHeader from "../../../../shared/components/profile/ProfileHeader";
 import ProfileBadgeCollection from "../../../explorer/components/profile/ProfileBadgeCollection";
 
-import { useAuth } from "../../../auth/contexts/AuthContext";
 import { useLoaderData } from "react-router-dom";
 
 const StyledExplorerProfile = styled.div`

@@ -9,13 +9,12 @@ import {
 import { useRef, useState } from "react";
 import Modal from "../modal/Modal";
 import Button from "../ui/Button";
-import { useSubmit } from "react-router-dom";
 import CondensedTable from "../ui/CondensedTable";
 import { useAuth } from "../../../features/auth/contexts/AuthContext";
 import { updateMe, updateUserInformation } from "../../../services/users";
 import Input from "../form/Input";
 import Bold from "../typography/Bold";
-import { capitalize, optimize } from "../../utils/helpers";
+import { optimize } from "../../utils/helpers";
 import { resolveImages } from "../../../services/uploads";
 import SpinnerMini from "../ui/SpinnerMini";
 import concho from "../../../assets/images/brand/default_avatar.webp";

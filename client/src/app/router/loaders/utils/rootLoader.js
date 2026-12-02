@@ -1,6 +1,5 @@
 import { redirect } from "react-router-dom";
 import { getMe } from "../../../../services/auth.js";
-import { useAuth } from "../../../../features/auth/contexts/AuthContext.jsx";
 
 const ROLE_HOME = {
   explorer: "/dashboard",

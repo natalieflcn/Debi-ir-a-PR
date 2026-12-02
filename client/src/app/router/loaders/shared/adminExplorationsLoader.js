@@ -1,5 +1,5 @@
 import { getExplorationsSummary } from "../../../../services/explorations";
-import { getAllUsers, getUsers } from "../../../../services/users";
+import { getAllUsers } from "../../../../services/users";
 
 export async function adminExplorationsLoader({ request }) {
   const { searchParams } = new URL(request.url);

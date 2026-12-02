@@ -3,10 +3,8 @@ import Logo from "../brand/Logo";
 import NavDesktop from "./NavDesktop";
 import NavMobile from "./NavMobile";
 import Bubbles from "../decorative/Bubbles";
-import BlueOverlay from "../../../assets/images/ui/BlueOverlay.webp";
 import Bold from "../typography/Bold";
 import BouncingLoader from "../decorative/BouncingLoader";
-import { useEffect, useState } from "react";
 import { useAuth } from "../../../features/auth/contexts/AuthContext";
 import Row from "../layout/Row";
 

@@ -1,10 +1,8 @@
 import Row from "../../../shared/components/layout/Row";
-import Button from "../../../shared/components/ui/Button";
-import Input from "../../../shared/components/form/Input";
+
 import FilterDropdown from "../../../shared/components/dropdown/FilterDropdown";
 import SortDropdown from "../../../shared/components/dropdown/SortDropdown";
-import { IoMdGrid } from "react-icons/io";
-import useClickOutside from "../../../shared/hooks/useClickOutside";
+
 import FeaturedExplorationToggle from "./FeaturedExplorationToggle";
 import styled from "styled-components";
 

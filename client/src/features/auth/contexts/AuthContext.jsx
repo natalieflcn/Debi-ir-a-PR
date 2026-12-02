@@ -1,7 +1,5 @@
 import { createContext, useContext, useEffect, useState } from "react";
 import { getMe, login, logout } from "../../../services/auth";
-
-import { useNavigate } from "react-router-dom";
 import { useQueryClient } from "@tanstack/react-query";
 
 const AuthContext = createContext(null);

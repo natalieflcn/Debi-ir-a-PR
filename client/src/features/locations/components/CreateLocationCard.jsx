@@ -16,7 +16,6 @@ import LocationTagBuilder from "../../../shared/components/form/LocationTagBuild
 import {
   deleteExplorationLocation,
   updateExplorationLocation,
-  validateLocation,
 } from "../../../services/explorations";
 import { useNavigate } from "react-router-dom";
 import DeleteConfirmationModal from "../../../shared/components/modal/DeleteConfirmationModal";

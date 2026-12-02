@@ -1,6 +1,6 @@
 import styled from "styled-components";
 import Heading from "../../../../shared/components/typography/Heading";
-import Row from "../../../../shared/components/layout/Row";
+
 import AmbassadorDashboardUserStats from "../../components/dashboard/AmbassadorDashboardUserStats";
 import AmbassadorDashboardProfileItem from "../../components/dashboard/AmbassadorDashboardProfileItem";
 
@@ -13,7 +13,6 @@ import DashboardExplorationsCreated from "../../../../shared/components/dashboar
 import DashboardNewExplorers from "../../../../shared/components/dashboard/DashboardNewExplorers";
 import DashboardTopExplorers from "../../../../shared/components/dashboard/DashboardTopExplorers";
 import { useLoaderData } from "react-router-dom";
-import { useAuth } from "../../../auth/contexts/AuthContext";
 
 const StyledAmbassadorDashboard = styled.div`
   display: flex;

@@ -1,4 +1,3 @@
-import { useParams } from "react-router-dom";
 import { apiFetch } from "./utils/apiFetch";
 
 export async function getExplorationsData() {

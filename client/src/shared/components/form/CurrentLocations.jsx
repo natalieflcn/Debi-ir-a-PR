@@ -2,7 +2,7 @@ import styled from "styled-components";
 import Row from "../layout/Row";
 import Heading from "../typography/Heading";
 import Button from "../ui/Button";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Modal from "../modal/Modal";
 
 import Bold from "../typography/Bold";

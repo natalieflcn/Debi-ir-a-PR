@@ -1,7 +1,7 @@
 import { getMe } from "../../../../services/auth";
 import { getAllExplorationProgress } from "../../../../services/explorationProgress";
 import { getExplorationsData } from "../../../../services/explorations";
-import { getAllUsers, getUsers } from "../../../../services/users";
+import { getAllUsers } from "../../../../services/users";
 
 function isActiveWithinDays(visitLog, days) {
   if (!visitLog?.length) return false;

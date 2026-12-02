@@ -167,8 +167,6 @@ function ManageExplorers() {
 
   const handleSort = (value) =>
     updateParams({ sort: value === "name" ? "name" : null });
-  const handleFilter = (value) =>
-    updateParams({ role: value === "all" ? null : value });
 
   return (
     <StyledExplorers>

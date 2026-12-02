@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Dropdown from "../dropdown/Dropdown";
+
 import Modal from "../modal/Modal";
 import Button from "../ui/Button";
 import Row from "../layout/Row";
@@ -67,7 +67,6 @@ const StyledIcon = styled.div`
 
 function LocationTagBuilder({ value, onChange }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
- 
 
   function toggleTag(tagId) {
     if (value.includes(tagId)) {
@@ -91,7 +90,7 @@ function LocationTagBuilder({ value, onChange }) {
 
         <TagCollection>
           {value.map((tagId) => {
-            const tag = TagCategories.find((c, i) => c.id === tagId);
+            const tag = TagCategories.find((c) => c.id === tagId);
 
             if (!tag) return null;
 

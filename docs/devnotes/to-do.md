@@ -795,7 +795,11 @@
 
 - [ ] Optimize public landing pages
   - [ ] Home
-  - [ ] How It Works
+    - [ ] Replace Hero GIF with video or lazy load everything else
+    - [ ] Meet Puerto Rico photos (< 50kb - 80kb)
+    - [ ] Track Your Journey graphic (< 50kb - 80kb)
+  - [x] How It Works
+    - [x] Videos (< 1.5mb - 2.0mb)
   - [x] About
     - [x] Panel/Sidebar image (< 30kb - 80kb)
     - [x] diapr GIF -> mp4 (< 100kb)
@@ -807,3 +811,6 @@
     - [x] Book icons (< 5kb - 15kb)
     - [x] Content images (< 50kb - 80kb)
     - [x] Organization logos (< 5kb - 15kb)
+
+- [ ] Make badges larger
+- [ ] Add voices to Brush Up Your Spanish

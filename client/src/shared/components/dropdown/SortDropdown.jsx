@@ -1,12 +1,4 @@
-import { useState } from "react";
-import styled from "styled-components";
-import Button from "../ui/Button";
 import Dropdown from "./Dropdown";
-
-const StyledSortDropdown = styled.div`
-  position: relative;
-  display: inline-block;
-`;
 
 function SortDropdown({ categories, onSort, initState }) {
   return (

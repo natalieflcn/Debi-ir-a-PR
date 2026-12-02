@@ -14,11 +14,8 @@ import {
   useSearchParams,
 } from "react-router-dom";
 import Bold from "../../../../shared/components/typography/Bold";
-import { useQuery, useQueryClient } from "@tanstack/react-query";
-import {
-  getAllMyExplorationProgress,
-  getExplorationProgress,
-} from "../../../../services/explorationProgress";
+import { useQuery } from "@tanstack/react-query";
+import { getAllMyExplorationProgress } from "../../../../services/explorationProgress";
 import Spinner from "../../../../shared/components/ui/Spinner";
 import { useAuth } from "../../../auth/contexts/AuthContext";
 

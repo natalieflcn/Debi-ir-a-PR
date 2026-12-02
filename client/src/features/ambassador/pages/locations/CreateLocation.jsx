@@ -1,5 +1,3 @@
-import { useState } from "react";
-
 import { useLoaderData } from "react-router-dom";
 
 import CreateLocationCard from "../../../locations/components/CreateLocationCard";

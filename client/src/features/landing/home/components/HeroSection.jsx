@@ -12,10 +12,25 @@ import {
   StyledHeroSectionContent,
 } from "./heroSection.styles";
 import RouterLink from "../../../../shared/components/routing/RouterLink";
+import { useEffect, useState } from "react";
+import useSlowConnection from "../../../../shared/hooks/useSlowConnection";
+import heroGif from "../../../../assets/images/ui/PRHeroSection.gif";
+import heroStill from "../../../../assets/images/ui/PRHeroStill.webp";
 
 function HeroSection() {
+  const slow = useSlowConnection();
+  const [gifReady, setGifReady] = useState(false);
+
+  useEffect(() => {
+    if (slow) return; // don't even download the GIF
+
+    const img = new Image();
+    img.src = heroGif;
+    img.onload = () => setGifReady(true);
+  }, [slow]);
+
   return (
-    <StyledHeroSectionBackground>
+    <StyledHeroSectionBackground $bg={gifReady && !slow ? heroGif : heroStill}>
       <StyledHeroSectionContent>
         <Row $gap="var(--gap-md)">
           <Heading as="h5">

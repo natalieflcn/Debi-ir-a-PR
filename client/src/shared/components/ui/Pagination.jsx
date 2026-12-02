@@ -1,7 +1,6 @@
 import Row from "../layout/Row";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa6";
 import Button from "./Button";
-import Heading from "../typography/Heading";
 import styled from "styled-components";
 
 const ButtonNumber = styled.p`
@@ -12,8 +11,6 @@ const ButtonNumber = styled.p`
 `;
 function Pagination({ currentPage, totalPages, onPageChange, $variation }) {
   if (totalPages <= 1) return null;
-
-  const highlightedPage = $variation === "primary" ? "darkRed" : "darkBlue";
 
   return (
     <Row $direction="horizontal">

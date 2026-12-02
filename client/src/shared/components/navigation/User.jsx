@@ -10,11 +10,10 @@ const StyledUser = styled.div`
 `;
 
 function User() {
-  const { isAuthenticated, loading, user, logoutUser, clearUser } = useAuth();
+  const { isAuthenticated, loading, logoutUser } = useAuth();
   const navigate = useNavigate();
 
   async function handleLogoutUser() {
-    // clearUser();
     await logoutUser();
     setTimeout(() => {
       navigate("/", { replace: true });

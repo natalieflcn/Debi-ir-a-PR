@@ -12,7 +12,7 @@ export const StyledHeroSectionBackground = styled.div`
   left: 50%;
   transform: translateX(-50%);
 
-  background-image: url(${HeroBackground});
+  background-image: url(${(hero) => hero.$bg});
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;

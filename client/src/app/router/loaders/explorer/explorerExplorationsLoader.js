@@ -1,8 +1,3 @@
-import {
-  getAllMyExplorationProgress,
-  getExplorationProgress,
-  getUserExplorationProgress,
-} from "../../../../services/explorationProgress";
 import { getExplorationsSummary } from "../../../../services/explorations";
 
 export async function explorerExplorationsLoader({ request }) {

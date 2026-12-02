@@ -14,7 +14,7 @@ import RouterLink from "../../../../shared/components/routing/RouterLink";
 import { useParams } from "react-router-dom";
 
 import { useLoaderData } from "react-router-dom";
-import { formatDate } from "../../../../shared/utils/helpers";
+
 import { toggleAdmin } from "../../../../services/users";
 
 const StyledExplorerDetails = styled.div`
