@@ -136,10 +136,7 @@ function ExplorationCarousel({ explorationData, userProgress }) {
                         <ImageContainer>
                           <Image
                             src={
-                              optimize(
-                                exploration.headerImage[0]?.url,
-                                "tiny",
-                              ) ?? diapr
+                              optimize(exploration.headerImage[0]?.url) ?? diapr
                             }
                             $width="100%"
                             $height="100%"
