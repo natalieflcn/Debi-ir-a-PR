@@ -38,12 +38,12 @@ const WorkFlowCard = function ({ section, index }) {
     <StyledWorkFlowCard
       key={section.id}
       $gap="var(--gap-md)"
-      $cardShadow="insetLG"
-      $shadowColor="var(--color-dark-200)"
+      $cardShadow="outsetSM"
+      $shadowColor="var(--color-light-0)"
       $cardColor={
         section.cardColor === "red"
-          ? `var(--color-red-300)`
-          : `var(--color-blue-300)`
+          ? `var(--color-red-200)`
+          : `var(--color-light-100)`
       }
     >
       <Heading
@@ -56,7 +56,11 @@ const WorkFlowCard = function ({ section, index }) {
 
       <Row>
         <Heading
-          $color="var(--color-light-200)"
+          $color={
+            section.cardColor === "red"
+              ? `var(--color-light-200)`
+              : `var(--color-blue-200)`
+          }
           $shadowColor="var(--color-blue-400)"
           as="h3"
         >
@@ -64,7 +68,14 @@ const WorkFlowCard = function ({ section, index }) {
         </Heading>
       </Row>
       <Row>
-        <Heading $color="var(--color-light-0)" as="h5">
+        <Heading
+          $color={
+            section.cardColor === "red"
+              ? `var(--color-light-200)`
+              : `var(--color-dark-100)`
+          }
+          as="h5"
+        >
           {section.description}
         </Heading>
       </Row>

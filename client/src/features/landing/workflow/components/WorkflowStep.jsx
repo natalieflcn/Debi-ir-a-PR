@@ -5,6 +5,7 @@ import Heading from "../../../../shared/components/typography/Heading";
 import Image from "../../../../shared/components/ui/Image";
 import Card from "../../../../shared/components/layout/Card";
 import WorkflowCard from "../../../../assets/images/ui/WorkflowCard.png";
+import LazyVideo from "./LazyVideo";
 
 const StyledStep = styled.div`
   display: flex;
@@ -46,11 +47,6 @@ const StyledCard = styled(Card)`
   }
 `;
 
-const StyledVideo = styled.video`
-  width: 100%;
-  height: auto;
-`;
-
 const StyledRow = styled(Row)`
   width: 55%;
 
@@ -68,12 +64,12 @@ const StyledHeading = styled(Heading)`
   }
 `;
 const WorkflowStep = function ({ step, index, stepIndex }) {
+  const isFirst = stepIndex === 0;
+
   return (
     <StyledStep $index={index} key={step.id}>
       <StyledRow>
-        <StyledVideo autoPlay loop muted playsInline preload="metadata">
-          <source src={step.demo} type="video/mp4" />
-        </StyledVideo>
+        <LazyVideo src={step.demo} poster={step.poster} priority={isFirst} />
       </StyledRow>
       <StyledCard $cardShadow="outsetLG" $cardColor={`url(${WorkflowCard})`}>
         <Heading

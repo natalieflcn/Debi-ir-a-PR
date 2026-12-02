@@ -5,6 +5,13 @@ import dashboardAnalytics from "../../../../assets/videos/dashboardAnalytics.mp4
 import explorations from "../../../../assets/videos/explorations.mp4";
 import explorerSignup from "../../../../assets/videos/explorerSignup.mp4";
 import trackProgress from "../../../../assets/videos/trackProgress.mp4";
+import ambassadorSignupPoster from "../../../../assets/videos/ambassadorSignup.webp";
+import badgeCollectionPoster from "../../../../assets/videos/badgeCollection.webp";
+import createExplorationPoster from "../../../../assets/videos/createExploration.webp";
+import dashboardAnalyticsPoster from "../../../../assets/videos/dashboardAnalytics.webp";
+import explorationsPoster from "../../../../assets/videos/explorations.webp";
+import explorerSignupPoster from "../../../../assets/videos/explorerSignup.webp";
+import trackProgressPoster from "../../../../assets/videos/trackProgress.webp";
 
 const workflowData = [
   {
@@ -22,7 +29,7 @@ const workflowData = [
           "Create a free account to get started.",
           " It only takes a minute — and your adventure begins the moment you sign up.",
         ],
-
+        poster: explorerSignupPoster,
         demo: explorerSignup,
       },
       {
@@ -32,7 +39,7 @@ const workflowData = [
           "Browse curated explorations across the island.",
           "Discover spots by town, find adventures near you, or explore themed journeys inspired by Puerto Rican culture, history, and art.",
         ],
-
+        poster: explorationsPoster,
         demo: explorations,
       },
       {
@@ -42,7 +49,7 @@ const workflowData = [
           "As you visit each location, mark it complete and watch your progress grow.",
           "Every check-in brings you one step closer to finishing the exploration.",
         ],
-
+        poster: trackProgressPoster,
         demo: trackProgress,
       },
       {
@@ -52,7 +59,7 @@ const workflowData = [
           "Complete an exploration to earn a badge!",
           "Show off your collection on your profile and see how much of the island you've truly experienced.",
         ],
-
+        poster: badgeCollectionPoster,
         demo: badgeCollection,
       },
     ],
@@ -78,7 +85,7 @@ const workflowData = [
           "To become an Ambassador, reach out to our team to request an account.",
           "We'll get you set up and ready to start building explorations.",
         ],
-
+        poster: ambassadorSignupPoster,
         demo: ambassadorSignup,
       },
       {
@@ -88,7 +95,7 @@ const workflowData = [
           "Design explorations around the places you love and the places that deserve more love.",
           "Invite people to your favorite restaurants, scenic landscapes, cultural landmarks, local bars, hidden beaches, and everything in between.",
         ],
-
+        poster: createExplorationPoster,
         demo: createExploration,
       },
       {
@@ -98,7 +105,7 @@ const workflowData = [
           "Watch in real time as Explorers discover your favorite spots.",
           "See which locations are getting the most visits and grow your impact across the island.",
         ],
-
+        poster: dashboardAnalyticsPoster,
         demo: dashboardAnalytics,
       },
     ],

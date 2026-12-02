@@ -1,9 +1,9 @@
-import food from "../../../../assets/images/about/food.jpeg";
+import food from "../../../../assets/images/about/food.webp";
 import landmarks from "../../../../assets/images/about/landmarks.webp";
 import nightlife from "../../../../assets/images/about/nightlife.jpeg";
 import atv from "../../../../assets/images/about/atv.jpeg";
 import activity from "../../../../assets/images/about/activity.webp";
-import beaches from "../../../../assets/images/about/beaches.jpeg";
+import beaches from "../../../../assets/images/about/beaches.webp";
 
 const meetPuertoRicoData = [
   {
