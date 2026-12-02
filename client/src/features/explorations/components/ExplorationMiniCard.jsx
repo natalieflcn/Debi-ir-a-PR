@@ -39,7 +39,7 @@ const CardImage = styled.img`
   object-fit: cover;
   object-position: center;
   opacity: ${({ $loaded }) => ($loaded ? 1 : 0)};
-  transition: opacity 0.3s ease-in;
+  transition: opacity 0.2s ease-in;
 `;
 
 const ExplorationCardHeading = styled(Heading)`
@@ -116,9 +116,7 @@ function ExplorationMiniCard({ exploration, city, buttonDetails, eager }) {
 
   return (
     <StyledExplorationCard $cardShadow="outsetLG">
-      <ExplorationCardBackground
-      // $image={optimize(exploration.headerImage[0]?.url)}
-      >
+      <ExplorationCardBackground>
         <CardImage
           src={optimize(exploration.headerImage[0]?.url, "small")}
           loading={eager ? "eager" : "lazy"}
