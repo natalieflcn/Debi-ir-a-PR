@@ -153,7 +153,7 @@ function Explorations() {
 
         {isSuccess && !isLoading && (
           <ExplorationCards>
-            {explorations.map((exploration) => {
+            {explorations.map((exploration, i) => {
               const city =
                 exploration.cities.length === 1
                   ? exploration.cities[0]
@@ -166,6 +166,7 @@ function Explorations() {
               return (
                 <ExplorationMiniCard
                   exploration={exploration}
+                  eager={i < 4}
                   city={city}
                   buttonDetails={ExplorerExplorationCardButton(
                     exploration.slug,

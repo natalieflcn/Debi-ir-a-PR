@@ -52,7 +52,7 @@ function ExplorerDashboardBadgeItem({
             {recentBadge ? (
               <>
                 <Image
-                  src={optimize(recentBadge?.image[0].url)}
+                  src={optimize(recentBadge?.image[0].url, "tiny")}
                   $width="5rem"
                 />
                 <Heading as="h6">{recentBadge?.name}</Heading>
@@ -94,7 +94,7 @@ function ExplorerDashboardBadgeItem({
             >
               {earnedBadges.map((badge) => (
                 <Image
-                  src={optimize(badge?.image[0]?.url)}
+                  src={optimize(badge?.image[0]?.url, "tiny")}
                   $width="5rem"
                   key={badge.exploration}
                   title={badge?.description}

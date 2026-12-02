@@ -6,7 +6,6 @@ import styled from "styled-components";
 import BadgeForm from "./BadgeForm";
 
 import { useEffect } from "react";
-import { optimize } from "../../utils/helpers";
 
 const StyledBadgeBuilder = styled.div`
   align-self: flex-start;

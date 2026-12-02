@@ -63,7 +63,7 @@ function PreviewImage({ item, ...props }) {
     ? blobUrl
     : typeof item === "string"
       ? item
-      : (optimize(item?.url) ?? item?.secure_url);
+      : (optimize(item?.url ?? item?.secure_url), "tiny");
 
   return src ? <Image src={src} {...props} /> : null;
 }
@@ -73,7 +73,7 @@ function getKey(item, index) {
     return `${item.name}-${item.size}-${item.lastModified}`;
   return typeof item === "string"
     ? item
-    : (item.publicId ?? optimize(item.url) ?? index);
+    : (item.publicId ?? optimize(item.url, "tiny") ?? index);
 }
 
 function ImageUploader({

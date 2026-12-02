@@ -57,7 +57,9 @@ function ExplorerExplorationCardFooterCTA({
           <Row $direction="horizontal" $align="space-evenly">
             <Row $direction="horizontal" $gap="var(--gap-lg)">
               <Image
-                src={optimize(exploration?.badge?.image[0]?.url) ?? diapr}
+                src={
+                  optimize(exploration?.badge?.image[0]?.url, "tiny") ?? diapr
+                }
                 $borderRadius="round"
                 $width="4rem"
               />
@@ -85,7 +87,7 @@ function ExplorerExplorationCardFooterCTA({
               <BadgeRow $direction="horizontal" $gap="var(--gap-lg)">
                 <Image
                   $width="5rem"
-                  src={optimize(exploration.badge?.image[0]?.url)}
+                  src={optimize(exploration.badge?.image[0]?.url, "tiny")}
                 />
                 <Heading as="h5" $color="var(--color-red-300)">
                   {exploration.badge.name}
@@ -107,7 +109,7 @@ function ExplorerExplorationCardFooterCTA({
               <BadgeRow $direction="horizontal" $gap="var(--gap-lg)">
                 <Image
                   $width="5rem"
-                  src={optimize(exploration.badge?.image[0]?.url)}
+                  src={optimize(exploration.badge?.image[0]?.url, "tiny")}
                 />
                 <Heading as="h5" $color="var(--color-red-300)">
                   {exploration.badge.name}

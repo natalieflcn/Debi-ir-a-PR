@@ -8,6 +8,7 @@ import Row from "../../../shared/components/layout/Row";
 import Button from "../../../shared/components/ui/Button";
 import RouterLink from "../../../shared/components/routing/RouterLink";
 import { optimize } from "../../../shared/utils/helpers";
+import { useEffect, useRef, useState } from "react";
 
 const StyledExplorationCard = styled(Card)`
   display: flex;
@@ -22,14 +23,23 @@ const StyledExplorationCard = styled(Card)`
 `;
 
 const ExplorationCardBackground = styled.div`
-  background-image: ${({ $image }) => `url(${$image})`};
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  flex-shrink: 0;
   position: relative;
+  flex-shrink: 0;
   height: 15rem;
   width: 100%;
+  overflow: hidden;
+  background-color: var(--color-red-100);
+`;
+
+const CardImage = styled.img`
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: ${({ $loaded }) => ($loaded ? 1 : 0)};
+  transition: opacity 0.3s ease-in;
 `;
 
 const ExplorationCardHeading = styled(Heading)`
@@ -42,6 +52,7 @@ const ExplorationCardHeading = styled(Heading)`
   background-color: rgba(241, 198, 202, 0.8);
   padding: 0.75rem 1.25rem;
   width: 85%;
+  z-index: 1;
   border-bottom-right-radius: var(--border-radius-md);
   border-top-right-radius: var(--border-radius-md);
 
@@ -95,12 +106,28 @@ const AddressRow = styled(Row)`
   }
 `;
 
-function ExplorationMiniCard({ exploration, city, buttonDetails }) {
+function ExplorationMiniCard({ exploration, city, buttonDetails, eager }) {
+  const [loaded, setLoaded] = useState(false);
+  const imgRef = useRef(null);
+
+  useEffect(() => {
+    if (imgRef.current?.complete) setLoaded(true);
+  }, []);
+
   return (
     <StyledExplorationCard $cardShadow="outsetLG">
       <ExplorationCardBackground
-        $image={optimize(exploration.headerImage[0]?.url)}
+      // $image={optimize(exploration.headerImage[0]?.url)}
       >
+        <CardImage
+          src={optimize(exploration.headerImage[0]?.url, "small")}
+          loading={eager ? "eager" : "lazy"}
+          fetchPriority={eager ? "high" : "auto"}
+          decoding="async"
+          onLoad={() => setLoaded(true)}
+          $loaded={loaded}
+          ref={imgRef}
+        />
         <ExplorationCardHeading
           as="h3"
           $color="var(--color-red-200)"

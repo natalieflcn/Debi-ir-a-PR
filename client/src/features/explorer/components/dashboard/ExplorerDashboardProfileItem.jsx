@@ -16,7 +16,7 @@ function ExplorerDashboardProfileItem({ profileData }) {
             {profileData.title}
           </Heading>
           <Image
-            src={optimize(profileData?.avatar?.url) || concho}
+            src={optimize(profileData?.avatar?.url, "tiny") || concho}
             $borderRadius="var(--border-radius-round)"
             $width="8rem"
             $height="8rem"

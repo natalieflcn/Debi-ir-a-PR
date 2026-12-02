@@ -205,7 +205,7 @@ const ProfileHeader = function ({ user, title }) {
   const [isHovered, setIsHovered] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [avatarPreviewSrc, setAvatarPreviewSrc] = useState(
-    optimize(user?.avatar?.url) ?? concho,
+    optimize(user?.avatar?.url, "tiny") ?? concho,
   );
   const [isUploadingAvatar, setIsUploadingAvatar] = useState(false);
   const { user: myUser, updateUser } = useAuth();
@@ -273,7 +273,7 @@ const ProfileHeader = function ({ user, title }) {
 
       if (isMyProfile) updateUser(data.data); // keep auth context in sync
 
-      setAvatarPreviewSrc(optimize(avatar.url)); // update state
+      setAvatarPreviewSrc(optimize(avatar.url, "tiny")); // update state
     } catch (err) {
       setAvatarPreviewSrc(previousAvatarSrc); // roll back the preview
       setErrors((prev) => ({ ...prev, avatar: err.message }));
