@@ -811,6 +811,10 @@
     - [x] Book icons (< 5kb - 15kb)
     - [x] Content images (< 50kb - 80kb)
     - [x] Organization logos (< 5kb - 15kb)
+  - [ ] Preload images for auth routes
+    - [ ] Login page
+    - [ ] Explorer signup page
+    - [ ] Ambassador signup page
 
 - [ ] Make badges larger
 - [ ] Add voices to Brush Up Your Spanish

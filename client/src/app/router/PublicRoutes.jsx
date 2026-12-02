@@ -6,19 +6,14 @@ import { preloadImages } from "../../shared/utils/helpers";
 import workflowCard from "../../assets/images/ui/WorkflowCard.webp";
 import { aboutThemeImages } from "../../styles/themes/aboutTheme";
 import { resourcesThemeImages } from "../../styles/themes/resourcesTheme";
-import explorerSignup from "../../assets/videos/explorerSignup.webp";
+import explorerWorkflowSignup from "../../assets/videos/explorerSignup.webp";
 import explorations from "../../assets/videos/explorations.webp";
 import heroStill from "../../assets/images/ui/PRHeroStill.webp";
+import ambassadorSignup from "../../assets/images/about/ambassadorSignup.webp";
+import login from "../../assets/images/about/login.webp";
+import explorerSignup from "../../assets/images/about/explorerSignup.webp";
 
 // Lazy Imported Components
-
-const Login = lazy(() => import("@/features/auth/pages/Login"));
-const ExplorerSignup = lazy(
-  () => import("@/features/auth/pages/ExplorerSignup"),
-);
-const AmbassadorSignup = lazy(
-  () => import("@/features/auth/pages/AmbassadorSignup"),
-);
 const ForgotPassword = lazy(
   () => import("@/features/auth/pages/ForgotPassword"),
 );
@@ -28,9 +23,12 @@ const Unauthorized = lazy(() => import("@/errors/Unauthorized"));
 // For preloading initial images for static pages
 
 const homeImages = [heroStill];
-const workflowImages = [workflowCard, explorerSignup, explorations];
+const workflowImages = [workflowCard, explorerWorkflowSignup, explorations];
 const aboutImages = [...aboutThemeImages];
 const resourcesImages = [...resourcesThemeImages];
+const loginImages = [login];
+const explorerSignupImages = [explorerSignup];
+const ambassadorSignupImages = [ambassadorSignup];
 
 // Public Route Definitons
 const PublicRoutes = [
@@ -77,9 +75,36 @@ const PublicRoutes = [
           return { Component };
         },
       },
-      { path: "login", element: <Login /> },
-      { path: "signup/explorer", element: <ExplorerSignup /> },
-      { path: "signup/ambassador", element: <AmbassadorSignup /> },
+      {
+        path: "login",
+        lazy: async () => {
+          const [{ default: Component }] = await Promise.all([
+            import("@/features/auth/pages/Login"),
+            preloadImages(loginImages),
+          ]);
+          return { Component };
+        },
+      },
+      {
+        path: "signup/explorer",
+        lazy: async () => {
+          const [{ default: Component }] = await Promise.all([
+            import("@/features/auth/pages/ExplorerSignup"),
+            preloadImages(explorerSignupImages),
+          ]);
+          return { Component };
+        },
+      },
+      {
+        path: "signup/ambassador",
+        lazy: async () => {
+          const [{ default: Component }] = await Promise.all([
+            import("@/features/auth/pages/AmbassadorSignup"),
+            preloadImages(ambassadorSignupImages),
+          ]);
+          return { Component };
+        },
+      },
     ],
   },
   { path: "forgot-password", element: <ForgotPassword /> },
